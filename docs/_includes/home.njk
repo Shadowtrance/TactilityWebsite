@@ -40,6 +40,32 @@ layout: base
   </p>
 </section>
 <script>
+  // Pixel-art screenshots only look clean when each image pixel covers a whole
+  // number of device pixels. With fractional display scaling or browser zoom
+  // (devicePixelRatio 1.25, 1.5, ...) the CSS size would stretch some pixels
+  // more than others, so shrink each one to the nearest whole multiple.
+  (function () {
+    var images = [].slice.call(document.querySelectorAll("img.pixel"));
+    function snap() {
+      var dpr = window.devicePixelRatio || 1;
+      images.forEach(function (img) {
+        img.style.width = "";
+        img.style.height = "";
+        if (getComputedStyle(img).imageRendering !== "pixelated") return;
+        var natural = img.naturalWidth || Number(img.getAttribute("width"));
+        var wanted = img.getBoundingClientRect().width;
+        if (!natural || !wanted) return;
+        var factor = Math.max(1, Math.floor((wanted * dpr) / natural + 0.01));
+        var width = (factor * natural) / dpr;
+        if (Math.abs(width - wanted) < 0.01) return;
+        img.style.width = width + "px";
+        img.style.height = "auto";
+      });
+    }
+    snap();
+    window.addEventListener("resize", snap);
+  })();
+
   (function () {
     var track = document.getElementById("shots-track");
     var nav = document.getElementById("shots-nav");
