@@ -4,7 +4,9 @@
     { "code": "en", "name": "English", "hreflang": "en", "ogLocale": "en_US" },
     { "code": "de", "name": "Deutsch", "hreflang": "de", "ogLocale": "de_DE" },
     { "code": "es", "name": "Español", "hreflang": "es", "ogLocale": "es_ES" },
+    { "code": "fr", "name": "Français", "hreflang": "fr", "ogLocale": "fr_FR" },
     { "code": "ja", "name": "日本語", "hreflang": "ja", "ogLocale": "ja_JP" },
+    { "code": "ko", "name": "한국어", "hreflang": "ko", "ogLocale": "ko_KR" },
     { "code": "zh", "name": "简体中文", "hreflang": "zh-CN", "ogLocale": "zh_CN" },
     { "code": "zh-tw", "name": "繁體中文", "hreflang": "zh-TW", "ogLocale": "zh_TW" }
   ],
@@ -313,6 +315,108 @@
         "legendNote": "狀態標記和標籤的意思請參閱<a href=\"{url}\">支援的裝置</a>頁面。",
         "description": "{title} 上的 Tactility：支援的功能、已知問題和連結。",
         "englishOnly": "裝置詳細資訊目前僅提供英文版。"
+      }
+    },
+    "fr": {
+      "tagline": "Un système d'exploitation pour les appareils ESP32",
+      "description": "Tactility est un système d'exploitation pour la famille de microcontrôleurs ESP32, avec un lanceur, des apps, un App Hub et la prise en charge de plus de 50 appareils.",
+      "skip": "Aller au contenu",
+      "menu": "Menu",
+      "language": "Langue",
+      "nav": {
+        "features": "Fonctionnalités",
+        "install": "Installer",
+        "devices": "Appareils",
+        "useCases": "Cas d'utilisation",
+        "community": "Communauté",
+        "docs": "Docs",
+        "licenses": "Licences et droits d'auteur",
+        "devDocs": "Documentation développeur"
+      },
+      "onThisPage": "Sur cette page",
+      "screenshots": "Captures d'écran",
+      "previousScreenshots": "Captures d'écran précédentes",
+      "nextScreenshots": "Captures d'écran suivantes",
+      "youtube": "Voir en action",
+      "supportedBy": "Avec le soutien de",
+      "badges": {
+        "recommended": "Recommandé",
+        "recommendedTitle": "Recommandé par le développeur",
+        "externalRam": "RAM externe",
+        "noExternalRam": "Pas de RAM externe",
+        "sdCard": "Carte SD",
+        "noSdCard": "Pas de carte SD",
+        "communityTested": "Testé par la communauté",
+        "incubating": "En incubation"
+      },
+      "devices": {
+        "search": "Rechercher parmi {count} appareils",
+        "searchLabel": "Rechercher des appareils",
+        "noMatch": "Aucun appareil ne correspond.",
+        "other": "Autres",
+        "incubating": "En incubation",
+        "incubatingNote": "En cours de développement : attends-toi à des fonctionnalités manquantes et à quelques imperfections."
+      },
+      "device": {
+        "breadcrumb": "Appareils pris en charge",
+        "chooseRevision": "Installer Tactility : choisis la révision de ton matériel",
+        "hardware": "Matériel {label}",
+        "install": "Installer Tactility",
+        "notSupported": "(non pris en charge)",
+        "legendNote": "La signification des symboles d'état et des badges est expliquée sur la page <a href=\"{url}\">appareils pris en charge</a>.",
+        "description": "Tactility sur {title} : fonctionnalités prises en charge, problèmes connus et liens.",
+        "englishOnly": "Les détails des appareils ne sont pour l'instant disponibles qu'en anglais."
+      }
+    },
+    "ko": {
+      "tagline": "ESP32 기기를 위한 운영체제",
+      "description": "Tactility는 ESP32 마이크로컨트롤러 제품군을 위한 운영체제로, 런처, 앱, App Hub를 제공하며 50개가 넘는 기기를 지원합니다.",
+      "skip": "본문으로 건너뛰기",
+      "menu": "메뉴",
+      "language": "언어",
+      "nav": {
+        "features": "기능",
+        "install": "설치",
+        "devices": "기기",
+        "useCases": "활용 사례",
+        "community": "커뮤니티",
+        "docs": "문서",
+        "licenses": "라이선스 및 저작권",
+        "devDocs": "개발자 문서"
+      },
+      "onThisPage": "이 페이지의 내용",
+      "screenshots": "스크린샷",
+      "previousScreenshots": "이전 스크린샷",
+      "nextScreenshots": "다음 스크린샷",
+      "youtube": "실제 동작 보기",
+      "supportedBy": "후원",
+      "badges": {
+        "recommended": "추천",
+        "recommendedTitle": "개발자 추천",
+        "externalRam": "외부 RAM",
+        "noExternalRam": "외부 RAM 없음",
+        "sdCard": "SD 카드",
+        "noSdCard": "SD 카드 없음",
+        "communityTested": "커뮤니티 테스트",
+        "incubating": "개발 중"
+      },
+      "devices": {
+        "search": "기기 {count}개 검색",
+        "searchLabel": "기기 검색",
+        "noMatch": "일치하는 기기가 없습니다.",
+        "other": "기타",
+        "incubating": "개발 중",
+        "incubatingNote": "아직 개발 중입니다. 일부 기능이 없거나 문제가 있을 수 있습니다."
+      },
+      "device": {
+        "breadcrumb": "지원 기기",
+        "chooseRevision": "Tactility 설치: 하드웨어 리비전을 선택하세요",
+        "hardware": "하드웨어 {label}",
+        "install": "Tactility 설치",
+        "notSupported": "(지원 안 함)",
+        "legendNote": "상태 기호와 배지의 의미는 <a href=\"{url}\">지원 기기</a> 페이지에서 설명합니다.",
+        "description": "{title}에서 실행되는 Tactility: 지원 기능, 알려진 문제, 링크.",
+        "englishOnly": "기기 상세 정보는 현재 영어로만 제공됩니다."
       }
     }
   }
