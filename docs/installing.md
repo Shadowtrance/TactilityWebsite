@@ -1,6 +1,6 @@
 ---
 title: "Installing"
-description: "Install Tactility on your ESP32 device with the Web Installer, or flash a release manually."
+description: "Install Tactility on your ESP32 device with the Web Installer, flash a release manually, or run it on a Linux or macOS computer."
 options:
   - title: Web Installer
     text: Install Tactility straight from your browser. No tools needed.
@@ -11,6 +11,10 @@ options:
     text: Download the firmware for your device and flash it yourself, as described below.
     label: Download a release
     url: https://github.com/ByteWelder/Tactility/releases
+  - title: Desktop
+    text: Run Tactility on a Raspberry Pi or another 64-bit Linux computer, or try it out with the simulator on Linux or macOS.
+    label: Download for desktop
+    url: https://docs.tactilityproject.org/main/user-guide/linux-desktop/
 ---
 
 ## Manual flashing
@@ -47,6 +51,15 @@ flash.ps COM3
 :::
 
 ::::
+
+## Desktop and simulator
+
+Tactility also runs on computers, without an ESP32 device:
+
+- [Linux Desktop](https://docs.tactilityproject.org/main/user-guide/linux-desktop/): Tactility on a Raspberry Pi (64-bit OS) or another 64-bit Linux computer, in a window, full screen or as the only program on the screen. It uses the Wi-Fi, Bluetooth, battery and GPIO of the computer.
+- [Simulator](https://docs.tactilityproject.org/main/os-development/simulator/): try Tactility and its apps on Linux or macOS, with imitated hardware.
+
+The downloads are on those pages.
 
 ## Development builds
 
