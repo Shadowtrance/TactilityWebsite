@@ -1,13 +1,15 @@
 {
   "defaultLanguage": "en",
   "languages": [
-    { "code": "en", "name": "English", "hreflang": "en", "ogLocale": "en_US" },
     { "code": "de", "name": "Deutsch", "hreflang": "de", "ogLocale": "de_DE" },
+    { "code": "en", "name": "English", "hreflang": "en", "ogLocale": "en_US" },
     { "code": "es", "name": "Español", "hreflang": "es", "ogLocale": "es_ES" },
     { "code": "fr", "name": "Français", "hreflang": "fr", "ogLocale": "fr_FR" },
+    { "code": "pl", "name": "Polski", "hreflang": "pl", "ogLocale": "pl_PL" },
+    { "code": "pt", "name": "Português", "hreflang": "pt", "ogLocale": "pt_PT" },
+    { "code": "zh", "name": "简体中文", "hreflang": "zh-CN", "ogLocale": "zh_CN" },
     { "code": "ja", "name": "日本語", "hreflang": "ja", "ogLocale": "ja_JP" },
     { "code": "ko", "name": "한국어", "hreflang": "ko", "ogLocale": "ko_KR" },
-    { "code": "zh", "name": "简体中文", "hreflang": "zh-CN", "ogLocale": "zh_CN" },
     { "code": "zh-tw", "name": "繁體中文", "hreflang": "zh-TW", "ogLocale": "zh_TW" }
   ],
   "strings": {
@@ -417,6 +419,108 @@
         "legendNote": "상태 기호와 배지의 의미는 <a href=\"{url}\">지원 기기</a> 페이지에서 설명합니다.",
         "description": "{title}에서 실행되는 Tactility: 지원 기능, 알려진 문제, 링크.",
         "englishOnly": "기기 상세 정보는 현재 영어로만 제공됩니다."
+      }
+    },
+    "pl": {
+      "tagline": "System operacyjny dla urządzeń ESP32",
+      "description": "Tactility to system operacyjny dla mikrokontrolerów z rodziny ESP32, z launcherem, aplikacjami, App Hub i obsługą ponad 50 urządzeń.",
+      "skip": "Przejdź do treści",
+      "menu": "Menu",
+      "language": "Język",
+      "nav": {
+        "features": "Funkcje",
+        "install": "Instalacja",
+        "devices": "Urządzenia",
+        "useCases": "Zastosowania",
+        "community": "Społeczność",
+        "docs": "Dokumentacja",
+        "licenses": "Licencje i prawa autorskie",
+        "devDocs": "Dokumentacja dla deweloperów"
+      },
+      "onThisPage": "Na tej stronie",
+      "screenshots": "Zrzuty ekranu",
+      "previousScreenshots": "Poprzednie zrzuty ekranu",
+      "nextScreenshots": "Następne zrzuty ekranu",
+      "youtube": "Zobacz w akcji",
+      "supportedBy": "Wspierają nas",
+      "badges": {
+        "recommended": "Polecane",
+        "recommendedTitle": "Polecane przez twórcę",
+        "externalRam": "Zewnętrzny RAM",
+        "noExternalRam": "Brak zewnętrznego RAM",
+        "sdCard": "Karta SD",
+        "noSdCard": "Brak karty SD",
+        "communityTested": "Testowane przez społeczność",
+        "incubating": "W rozwoju"
+      },
+      "devices": {
+        "search": "Szukaj wśród {count} urządzeń",
+        "searchLabel": "Szukaj urządzeń",
+        "noMatch": "Brak pasujących urządzeń.",
+        "other": "Inne",
+        "incubating": "W rozwoju",
+        "incubatingNote": "Wciąż w rozwoju: może brakować niektórych funkcji i mogą występować błędy."
+      },
+      "device": {
+        "breadcrumb": "Obsługiwane urządzenia",
+        "chooseRevision": "Instalacja Tactility: wybierz wersję sprzętu",
+        "hardware": "Sprzęt {label}",
+        "install": "Zainstaluj Tactility",
+        "notSupported": "(nieobsługiwane)",
+        "legendNote": "Znaczenie symboli stanu i oznaczeń wyjaśnia strona <a href=\"{url}\">obsługiwanych urządzeń</a>.",
+        "description": "Tactility na {title}: obsługiwane funkcje, znane problemy i linki.",
+        "englishOnly": "Szczegóły urządzeń są na razie dostępne tylko po angielsku."
+      }
+    },
+    "pt": {
+      "tagline": "Um sistema operativo para dispositivos ESP32",
+      "description": "O Tactility é um sistema operativo para a família de microcontroladores ESP32, com launcher, apps, App Hub e suporte para mais de 50 dispositivos.",
+      "skip": "Saltar para o conteúdo",
+      "menu": "Menu",
+      "language": "Idioma",
+      "nav": {
+        "features": "Funcionalidades",
+        "install": "Instalar",
+        "devices": "Dispositivos",
+        "useCases": "Casos de utilização",
+        "community": "Comunidade",
+        "docs": "Docs",
+        "licenses": "Licenças e direitos de autor",
+        "devDocs": "Documentação para programadores"
+      },
+      "onThisPage": "Nesta página",
+      "screenshots": "Capturas de ecrã",
+      "previousScreenshots": "Capturas de ecrã anteriores",
+      "nextScreenshots": "Capturas de ecrã seguintes",
+      "youtube": "Ver em ação",
+      "supportedBy": "Com o apoio de",
+      "badges": {
+        "recommended": "Recomendado",
+        "recommendedTitle": "Recomendado pelo programador",
+        "externalRam": "RAM externa",
+        "noExternalRam": "Sem RAM externa",
+        "sdCard": "Cartão SD",
+        "noSdCard": "Sem cartão SD",
+        "communityTested": "Testado pela comunidade",
+        "incubating": "Em incubação"
+      },
+      "devices": {
+        "search": "Pesquisar {count} dispositivos",
+        "searchLabel": "Pesquisar dispositivos",
+        "noMatch": "Nenhum dispositivo corresponde.",
+        "other": "Outros",
+        "incubating": "Em incubação",
+        "incubatingNote": "Ainda em desenvolvimento: podem faltar funcionalidades e existir alguns problemas."
+      },
+      "device": {
+        "breadcrumb": "Dispositivos suportados",
+        "chooseRevision": "Instalar o Tactility: escolha a revisão do hardware",
+        "hardware": "Hardware {label}",
+        "install": "Instalar o Tactility",
+        "notSupported": "(não suportado)",
+        "legendNote": "O significado dos símbolos de estado e das etiquetas é explicado na página <a href=\"{url}\">dispositivos suportados</a>.",
+        "description": "Tactility no {title}: funcionalidades suportadas, problemas conhecidos e ligações.",
+        "englishOnly": "Os detalhes dos dispositivos só estão disponíveis em inglês, por enquanto."
       }
     }
   }

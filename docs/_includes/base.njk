@@ -78,6 +78,7 @@
       <details class="lang-menu">
         <summary aria-label="{{ t.language }}: {{ language.name }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>{{ lang | upper }}</summary>
         <ul>
+          {#- Menu order is the order in i18n.json: Latin-script names alphabetically, then the others alphabetically by country code (see README) #}
           {%- for item in i18n.languages %}
           <li><a href="{{ basePath | localeUrl(item.code) }}" data-language="{{ item.code }}" hreflang="{{ item.hreflang }}" lang="{{ item.hreflang }}"{% if item.code == lang %} aria-current="true"{% endif %}>{{ item.name }}</a></li>
           {%- endfor %}
