@@ -1,7 +1,6 @@
 ---
 title: "M5Stack PaperS3"
 vendor: M5Stack
-psram: true
 sdcard: true
 recommended: true
 community: false

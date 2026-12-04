@@ -1,7 +1,6 @@
 ---
 title: "Espressif ESP32-S31-Korvo-1"
 vendor: Espressif
-psram: true
 sdcard: true
 recommended: true
 community: false

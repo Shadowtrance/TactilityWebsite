@@ -1,7 +1,6 @@
 ---
 title: "LilyGO T-Embed CC1101"
 vendor: LilyGO
-psram: true
 sdcard: true
 recommended: false
 community: false

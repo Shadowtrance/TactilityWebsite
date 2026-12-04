@@ -1,7 +1,6 @@
 ---
 title: "unPhone"
 vendor: unPhone
-psram: true
 sdcard: true
 recommended: false
 community: false

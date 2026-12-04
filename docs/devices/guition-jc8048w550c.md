@@ -1,7 +1,6 @@
 ---
 title: "Guition JC8048W550C"
 vendor: Guition
-psram: true
 sdcard: true
 recommended: false
 community: false

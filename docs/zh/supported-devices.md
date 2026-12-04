@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: 支持的设备
-description: 可以运行 Tactility 的 ESP32 设备，以及它们的内存、SD 卡和功能支持情况。
+description: 可以运行 Tactility 的 ESP32 设备，以及它们的 SD 卡和功能支持情况。
 permalink: /zh/devices/
 ---
 
@@ -12,7 +12,6 @@ permalink: /zh/devices/
 ## 图例 {#legend}
 
 - **⭐**：开发者推荐。
-- **外部 RAM**：设备带有外部 RAM（PSRAM）。没有外部 RAM 的设备也能运行 Tactility，但内存比较紧张。
 - **SD 卡**：SD 卡槽可以正常使用。“无 SD 卡”表示卡槽不存在、无法使用或尚未实现。
 - **社区测试**：开发者没有这些开发板，因此质量控制依赖社区。
 - **开发中**：支持工作仍在进行中。

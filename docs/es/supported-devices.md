@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: Dispositivos compatibles
-description: Dispositivos ESP32 que ejecutan Tactility, con su memoria, tarjeta SD y funciones compatibles.
+description: Dispositivos ESP32 que ejecutan Tactility, con su tarjeta SD y funciones compatibles.
 permalink: /es/devices/
 ---
 
@@ -13,7 +13,6 @@ Algunas combinaciones de hardware son compatibles oficialmente.
 ## Leyenda {#legend}
 
 - **⭐**: recomendado por el desarrollador.
-- **RAM externa**: el dispositivo tiene RAM externa (PSRAM). Los dispositivos sin ella pueden ejecutar Tactility, pero la memoria es limitada.
 - **Tarjeta SD**: la ranura para tarjeta SD funciona. «Sin tarjeta SD» significa que no está disponible, no funciona o no está implementada.
 - **Probado por la comunidad**: el desarrollador no tiene estas placas, así que el control de calidad depende de la comunidad.
 - **En desarrollo**: el soporte todavía está en desarrollo.

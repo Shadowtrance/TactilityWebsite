@@ -1,7 +1,6 @@
 ---
 title: "LilyGO T5 4.7 Inch E-Paper S3"
 vendor: LilyGO
-psram: true
 sdcard: true
 recommended: false
 community: true

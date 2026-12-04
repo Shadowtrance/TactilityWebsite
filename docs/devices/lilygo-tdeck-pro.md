@@ -1,7 +1,6 @@
 ---
 title: "LilyGO T-Deck Pro"
 vendor: LilyGO
-psram: true
 sdcard: true
 recommended: false
 community: false

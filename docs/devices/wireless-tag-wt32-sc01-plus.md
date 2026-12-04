@@ -1,7 +1,6 @@
 ---
 title: "Wireless Tag WT32 SC01 Plus"
 vendor: Wireless Tag
-psram: true
 sdcard: true
 recommended: false
 community: true

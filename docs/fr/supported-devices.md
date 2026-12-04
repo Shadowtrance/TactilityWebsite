@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: Appareils pris en charge
-description: Les appareils ESP32 sur lesquels Tactility fonctionne, avec des informations sur la mémoire, la carte SD et les fonctionnalités prises en charge.
+description: Les appareils ESP32 sur lesquels Tactility fonctionne, avec des informations sur la carte SD et les fonctionnalités prises en charge.
 permalink: /fr/devices/
 ---
 
@@ -13,7 +13,6 @@ Certaines combinaisons matérielles sont officiellement prises en charge.
 ## Légende {#legend}
 
 - **⭐** : recommandé par le développeur.
-- **RAM externe** : l'appareil dispose de RAM externe (PSRAM). Les appareils sans RAM externe peuvent faire tourner Tactility, mais la mémoire est limitée.
 - **Carte SD** : le lecteur de carte SD fonctionne. « Pas de carte SD » signifie qu'il est absent, défectueux ou pas encore implémenté.
 - **Testé par la communauté** : le développeur ne possède pas ces cartes, le contrôle qualité repose donc sur la communauté.
 - **En incubation** : la prise en charge est encore en cours de développement.

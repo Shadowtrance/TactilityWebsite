@@ -1,7 +1,6 @@
 ---
 title: "CYD ES3C28P"
 vendor: CYD
-psram: true
 sdcard: true
 recommended: false
 community: true

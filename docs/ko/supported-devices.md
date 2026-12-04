@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: 지원 기기
-description: Tactility가 실행되는 ESP32 기기와 메모리, SD 카드, 지원 기능 정보.
+description: Tactility가 실행되는 ESP32 기기와 SD 카드, 지원 기능 정보.
 permalink: /ko/devices/
 ---
 
@@ -13,7 +13,6 @@ permalink: /ko/devices/
 ## 범례 {#legend}
 
 - **⭐**: 개발자 추천.
-- **외부 RAM**: 기기에 외부 RAM(PSRAM)이 있습니다. 외부 RAM이 없는 기기도 Tactility를 실행할 수 있지만 메모리가 부족합니다.
 - **SD 카드**: SD 카드 슬롯이 동작합니다. 'SD 카드 없음'은 슬롯이 없거나, 고장 났거나, 아직 구현되지 않았다는 뜻입니다.
 - **커뮤니티 테스트**: 개발자가 이 보드를 갖고 있지 않아 품질 관리는 커뮤니티에 의존합니다.
 - **개발 중**: 지원 작업이 아직 진행 중입니다.

@@ -1,7 +1,6 @@
 ---
 title: "Waveshare ESP32 S3 Touch LCD 4.3\""
 vendor: Waveshare
-psram: true
 sdcard: true
 recommended: false
 community: false

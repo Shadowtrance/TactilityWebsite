@@ -1,7 +1,6 @@
 ---
 title: "Tulip Creative Computer 4r11"
 vendor: Tulip
-psram: true
 sdcard: true
 recommended: false
 community: true

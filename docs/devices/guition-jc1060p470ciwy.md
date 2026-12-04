@@ -1,7 +1,6 @@
 ---
 title: "Guition JC1060P470C-I-W-Y"
 vendor: Guition
-psram: true
 sdcard: true
 recommended: false
 community: false

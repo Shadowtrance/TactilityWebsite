@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: Obsługiwane urządzenia
-description: Urządzenia ESP32, na których działa Tactility, z informacjami o pamięci, karcie SD i obsługiwanych funkcjach.
+description: Urządzenia ESP32, na których działa Tactility, z informacjami o karcie SD i obsługiwanych funkcjach.
 permalink: /pl/devices/
 ---
 
@@ -13,7 +13,6 @@ Niektóre konfiguracje sprzętowe są oficjalnie obsługiwane.
 ## Legenda {#legend}
 
 - **⭐**: polecane przez twórcę.
-- **Zewnętrzny RAM**: urządzenie ma zewnętrzną pamięć RAM (PSRAM). Urządzenia bez niej mogą uruchomić Tactility, ale pamięci jest mało.
 - **Karta SD**: czytnik kart SD działa. „Brak karty SD” oznacza, że czytnika nie ma, nie działa lub nie jest jeszcze zaimplementowany.
 - **Testowane przez społeczność**: twórca nie ma tych płytek, więc kontrola jakości opiera się na społeczności.
 - **W rozwoju**: obsługa jest wciąż rozwijana.

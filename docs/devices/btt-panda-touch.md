@@ -1,7 +1,6 @@
 ---
 title: "BigTreeTech Panda Touch & K Touch"
 vendor: BigTreeTech
-psram: true
 sdcard: false
 recommended: false
 community: true

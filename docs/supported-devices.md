@@ -1,7 +1,7 @@
 ---
 layout: devices
 title: Supported Devices
-description: ESP32 devices that run Tactility, with their memory, SD card and feature support.
+description: ESP32 devices that run Tactility, with their SD card and feature support.
 permalink: /devices/
 ---
 
@@ -13,7 +13,6 @@ Some hardware combinations are officially supported.
 ## Legend
 
 - **⭐**: recommended by the developer.
-- **External RAM**: the device has external RAM (PSRAM). Devices without it can run Tactility, but memory is tight.
 - **SD card**: the SD card slot works. "No SD card" means it is unavailable, broken or not implemented.
 - **Community tested**: these boards are not owned by the developer, so quality control is limited to community efforts.
 - **Incubating**: support is still being worked on.

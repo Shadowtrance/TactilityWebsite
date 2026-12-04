@@ -1,7 +1,6 @@
 ---
 title: "Elecrow CrowPanel Advance 3.5\""
 vendor: Elecrow
-psram: true
 sdcard: true
 recommended: true
 community: false

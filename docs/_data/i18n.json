@@ -38,8 +38,6 @@
       "badges": {
         "recommended": "Recommended",
         "recommendedTitle": "Recommended by the developer",
-        "externalRam": "External RAM",
-        "noExternalRam": "No external RAM",
         "sdCard": "SD card",
         "noSdCard": "No SD card",
         "communityTested": "Community tested",
@@ -89,8 +87,6 @@
       "badges": {
         "recommended": "Empfohlen",
         "recommendedTitle": "Vom Entwickler empfohlen",
-        "externalRam": "Externer RAM",
-        "noExternalRam": "Kein externer RAM",
         "sdCard": "SD-Karte",
         "noSdCard": "Keine SD-Karte",
         "communityTested": "Von der Community getestet",
@@ -140,8 +136,6 @@
       "badges": {
         "recommended": "Recomendado",
         "recommendedTitle": "Recomendado por el desarrollador",
-        "externalRam": "RAM externa",
-        "noExternalRam": "Sin RAM externa",
         "sdCard": "Tarjeta SD",
         "noSdCard": "Sin tarjeta SD",
         "communityTested": "Probado por la comunidad",
@@ -191,8 +185,6 @@
       "badges": {
         "recommended": "おすすめ",
         "recommendedTitle": "開発者のおすすめ",
-        "externalRam": "外部RAM",
-        "noExternalRam": "外部RAMなし",
         "sdCard": "SDカード",
         "noSdCard": "SDカードなし",
         "communityTested": "コミュニティで検証",
@@ -242,8 +234,6 @@
       "badges": {
         "recommended": "推荐",
         "recommendedTitle": "开发者推荐",
-        "externalRam": "外部 RAM",
-        "noExternalRam": "无外部 RAM",
         "sdCard": "SD 卡",
         "noSdCard": "无 SD 卡",
         "communityTested": "社区测试",
@@ -293,8 +283,6 @@
       "badges": {
         "recommended": "推薦",
         "recommendedTitle": "開發者推薦",
-        "externalRam": "外部 RAM",
-        "noExternalRam": "無外部 RAM",
         "sdCard": "SD 卡",
         "noSdCard": "無 SD 卡",
         "communityTested": "社群測試",
@@ -344,8 +332,6 @@
       "badges": {
         "recommended": "Recommandé",
         "recommendedTitle": "Recommandé par le développeur",
-        "externalRam": "RAM externe",
-        "noExternalRam": "Pas de RAM externe",
         "sdCard": "Carte SD",
         "noSdCard": "Pas de carte SD",
         "communityTested": "Testé par la communauté",
@@ -395,8 +381,6 @@
       "badges": {
         "recommended": "추천",
         "recommendedTitle": "개발자 추천",
-        "externalRam": "외부 RAM",
-        "noExternalRam": "외부 RAM 없음",
         "sdCard": "SD 카드",
         "noSdCard": "SD 카드 없음",
         "communityTested": "커뮤니티 테스트",
@@ -446,8 +430,6 @@
       "badges": {
         "recommended": "Polecane",
         "recommendedTitle": "Polecane przez twórcę",
-        "externalRam": "Zewnętrzny RAM",
-        "noExternalRam": "Brak zewnętrznego RAM",
         "sdCard": "Karta SD",
         "noSdCard": "Brak karty SD",
         "communityTested": "Testowane przez społeczność",
@@ -497,8 +479,6 @@
       "badges": {
         "recommended": "Recomendado",
         "recommendedTitle": "Recomendado pelo programador",
-        "externalRam": "RAM externa",
-        "noExternalRam": "Sem RAM externa",
         "sdCard": "Cartão SD",
         "noSdCard": "Sem cartão SD",
         "communityTested": "Testado pela comunidade",

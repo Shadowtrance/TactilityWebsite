@@ -1,7 +1,6 @@
 ---
 title: "M5Stack CoreS3"
 vendor: M5Stack
-psram: true
 sdcard: true
 recommended: false
 community: false

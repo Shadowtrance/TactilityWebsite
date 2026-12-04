@@ -7,7 +7,7 @@ layout: base
     <p class="breadcrumb"><a href="{{ "/devices/" | localeUrl(lang) }}">{{ t.device.breadcrumb }}</a> <span aria-hidden="true">/</span> {{ vendor }}</p>
     <h1>{{ title }}</h1>
     <p class="badges">
-      {%- set device = { recommended: recommended, psram: psram, sdcard: sdcard, community: community, incubating: incubating } %}
+      {%- set device = { recommended: recommended, sdcard: sdcard, community: community, incubating: incubating } %}
       {% include "badges.njk" %}
     </p>
     {%- set targets = installer | installTargets(deviceSlug or page.fileSlug) %}

@@ -1,7 +1,6 @@
 ---
 title: "Waveshare ESP32 S3 ePaper 3.97\""
 vendor: Waveshare
-psram: true
 sdcard: true
 recommended: false
 community: false
