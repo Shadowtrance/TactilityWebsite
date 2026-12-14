@@ -1,7 +1,7 @@
 ---
 title: "Tulip Creative Computer 4r11"
 vendor: Tulip
-sdcard: true
+sdcard: false
 recommended: false
 community: true
 incubating: false
