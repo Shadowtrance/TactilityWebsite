@@ -2,7 +2,7 @@
 title: "Elecrow CrowPanel Advance 7.0\" ESP32-P4"
 vendor: Elecrow
 sdcard: true
-recommended: false
+recommended: true
 community: false
 incubating: false
 installer:
@@ -32,6 +32,7 @@ The hardware version is printed on the back of the board. Each version needs its
 | Speaker | ✅ | V1.2 and V1.3: `NS4168` amplifier. V2.0: `ES8311` codec. |
 | Microphone | ✅ | V1.2 and V1.3: PDM microphone. V2.0: `ES7210` codec. |
 | Power status | ✅ | Battery voltage, charge level and charging state. Not tested on V2.0. The charge level is a rough estimate while charging. |
+| Wireless module | 🚧 | |
 
 ## Known issues
 

@@ -2,7 +2,7 @@
 title: "LilyGO T-Deck"
 vendor: LilyGO
 sdcard: true
-recommended: false
+recommended: true
 community: false
 incubating: false
 ---
