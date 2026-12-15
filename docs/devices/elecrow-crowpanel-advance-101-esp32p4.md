@@ -1,14 +1,23 @@
 ---
-title: "Elecrow CrowPanel Advance 10.1\" ESP32-P4 V2"
+title: "Elecrow CrowPanel Advance 10.1\" ESP32-P4"
 vendor: Elecrow
 sdcard: true
 recommended: false
 community: false
-incubating: true
+incubating: false
+installer:
+  - id: elecrow-crowpanel-advance-101-esp32p4-v1
+    label: V1.2 / V1.3
+  - id: elecrow-crowpanel-advance-101-esp32p4-v2
+    label: V2.0
 ---
 
-> [!WARNING]
-> This firmware is for hardware version V2.0, which has an ESP32-P4 with chip revision v3. The hardware version is printed on the back of the board. For other versions, use the [V1 firmware](devices/elecrow-crowpanel-advance-101-esp32p4-v1.md).
+## Hardware variants
+
+The hardware version is printed on the back of the board. Each version needs its own firmware:
+
+- V1.2 and V1.3: ESP32-P4 with chip revision v1
+- V2.0: ESP32-P4 with chip revision v3
 
 ## Feature support
 
@@ -20,8 +29,9 @@ incubating: true
 | Wi-Fi | ✅ | Via the ESP32-C6 |
 | Bluetooth | ✅ | BLE via the ESP32-C6 |
 | SD card | ✅ | |
-| Speaker | ✅ | `ES8311` codec |
-| Microphone | ✅ | `ES7210` codec |
+| Speaker | ✅ | V1.2 and V1.3: `NS4168` amplifier. V2.0: `ES8311` codec. |
+| Microphone | ✅ | V1.2 and V1.3: PDM microphone. V2.0: `ES7210` codec. |
+| Power status | ✅ | Battery voltage, charge level and charging state. Not tested on V2.0. The charge level is a rough estimate while charging. |
 
 ## Known issues
 

@@ -1,4 +1,8 @@
 [
   { "from": "/support/", "to": "/community/" },
-  { "from": "/faq/", "to": "/use-cases/" }
+  { "from": "/faq/", "to": "/use-cases/" },
+  { "from": "/devices/elecrow-crowpanel-advance-7-esp32p4-v1/", "to": "/devices/elecrow-crowpanel-advance-7-esp32p4/" },
+  { "from": "/devices/elecrow-crowpanel-advance-7-esp32p4-v2/", "to": "/devices/elecrow-crowpanel-advance-7-esp32p4/" },
+  { "from": "/devices/elecrow-crowpanel-advance-101-esp32p4-v1/", "to": "/devices/elecrow-crowpanel-advance-101-esp32p4/" },
+  { "from": "/devices/elecrow-crowpanel-advance-101-esp32p4-v2/", "to": "/devices/elecrow-crowpanel-advance-101-esp32p4/" }
 ]
