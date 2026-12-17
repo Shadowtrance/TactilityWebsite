@@ -2,10 +2,12 @@
 title: "Seeed Studio Wio Tracker L2 Pro"
 vendor: Seeed Studio
 sdcard: true
-recommended: false
+recommended: true
 community: true
 incubating: false
 ---
+
+An ESP32-S3 handheld with LoRa, GPS, a 3.2" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
 
 ## Feature support
 

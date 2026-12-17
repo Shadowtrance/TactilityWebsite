@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 board with a 5" 800x480 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 > [!WARNING]
 > The device does not power on with a USB-C to USB-C cable. Use a USB-C to USB-A cable instead.
 

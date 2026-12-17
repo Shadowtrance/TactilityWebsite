@@ -7,6 +7,8 @@ community: true
 incubating: false
 ---
 
+An ESP32-S3 touchscreen controller for 3D printers with a 5" 800x480 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

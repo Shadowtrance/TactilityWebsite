@@ -8,7 +8,7 @@ incubating: false
 installer: es3c28p
 ---
 
-A CYD ("Cheap Yellow Display") board.
+A CYD ("Cheap Yellow Display") ESP32-S3 board with a 2.8" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
 
 ## Feature support
 

@@ -2,7 +2,7 @@
 title: "Elecrow CrowPanel Advance 10.1\" ESP32-P4"
 vendor: Elecrow
 sdcard: true
-recommended: true
+recommended: false
 community: false
 incubating: false
 installer:
@@ -11,6 +11,8 @@ installer:
   - id: elecrow-crowpanel-advance-101-esp32p4-v2
     label: V2.0
 ---
+
+An ESP32-P4 board with a 10.1" 1024x600 touch display, 16 MB of flash and 32 MB of PSRAM.
 
 ## Hardware variants
 

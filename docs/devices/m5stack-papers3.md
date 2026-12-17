@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 device with a 4.7" 960x540 e-paper touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

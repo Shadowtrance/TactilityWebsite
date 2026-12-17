@@ -7,8 +7,7 @@ community: false
 incubating: false
 ---
 
-> [!NOTE]
-> Rendering is slower than on most devices because of hardware and software limitations. A full screen refresh takes a bit less than half a second. Updates to smaller areas of the screen are much faster.
+An ESP32-S3 board with a 3.5" 480x320 touch display, 16 MB of flash and 8 MB of PSRAM.
 
 ## Feature support
 

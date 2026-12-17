@@ -36,7 +36,7 @@ NAND that serves as the user-data volume.
 | SD card | ❌ | No SD slot; the NAND volume serves the same role |
 | Deep sleep | ✅ | AI button (GPIO7) wake |
 | Software power-off | ✅ | SAM8108 power controller via GPIO57 |
-| Camera | 🚧 | V1.4 `SC101IOT` support isn't part of the current device definition yet; the V1.2 `OV3640` module isn't supported |
+| Camera | ✅ | V1.4 module with `SC101IOT`; the V1.2 `OV3640` module isn't supported |
 | 802.15.4 Zigbee/Thread | 🚧 | Supported by the silicon, no Tactility radio service yet |
 | External apps (SDK) | ✅ | `esp32s31` SDK platform; apps build with `tt app bir --architecture esp32s31` |
 
@@ -59,8 +59,6 @@ NAND that serves as the user-data volume.
 - The app console is a separate USB device from the ROM download interface, so
   `idf.py flash monitor` isn't a single command. Bootloader and early boot logs require a
   UART or USB-Serial/JTAG console.
-- Camera module support isn't included yet. V1.4 `SC101IOT` support is paused, and the
-  V1.2 `OV3640` module isn't implemented.
 - v1.0 hardware needs runtime revision detection (different I2C/LCD pins and codec rail).
 
 ## Links

@@ -12,7 +12,7 @@ Some hardware combinations are officially supported.
 
 ## Legend
 
-- **⭐**: recommended by the developer.
+- **⭐**: recommended by the developer. As a guideline, these devices have an SD card slot, a case, at least 8 MB of PSRAM, enough flash storage for OTA updates and no known hardware issues. Not every recommended device meets all of these.
 - **SD card**: the SD card slot works. "No SD card" means it is unavailable, broken or not implemented.
 - **Community tested**: these boards are not owned by the developer, so quality control is limited to community efforts.
 - **Incubating**: support is still being worked on.

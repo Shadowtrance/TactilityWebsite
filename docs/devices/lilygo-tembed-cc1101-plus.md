@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 handheld with a sub-GHz radio, an encoder wheel, a 1.9" 320x170 display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 handheld with a keyboard, a trackball, a 2.8" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |
@@ -23,10 +25,6 @@ incubating: false
 | Touch | ✅ | `GT911` |
 | Backlight control | ✅ | Brightness control |
 | Keyboard backlight | ✅ | |
-
-## Known issues
-
-- Touch: without a battery, the device sometimes fails to initialize touch. Disconnect the USB cable, wait 5 seconds and try again.
 
 ## Links
 

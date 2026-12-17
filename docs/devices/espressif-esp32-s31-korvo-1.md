@@ -24,7 +24,8 @@ ESP32-S3-LCD-EV-Board-SUB3 subboard, 16 MB of flash and 16 MB of PSRAM.
 | SD card | ✅ | microSD |
 | USB Mass Storage | ✅ | |
 | RGB LED | ✅ | `WS2812` |
-| Audio | 🚧 | `ES8389` codec, no driver yet |
+| Speaker | ✅ | `ES8389`, requires an external speaker |
+| Microphone | ✅ | `ES8389` |
 | Camera | 🚧 | |
 | Buttons | 🚧 | |
 | SPI NAND | ❌ | Shares its pins with the microSD slot and needs hardware rework to select |
@@ -32,3 +33,4 @@ ESP32-S3-LCD-EV-Board-SUB3 subboard, 16 MB of flash and 16 MB of PSRAM.
 ## Links
 
 - [Official documentation](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-korvo-1/user_guide.html)
+- [3D-printable case (Printables)](https://www.printables.com/model/1913463-case-for-esp32-s31-korvo-1)

@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-P4 tablet with a 5" 1280x720 touch display, 16 MB of flash and 32 MB of PSRAM.
+
 ## Hardware variants
 
 All current hardware variants are supported:

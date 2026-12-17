@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 board with a 4.3" 800x480 touch display and 8 MB of PSRAM.
+
 > [!WARNING]
 > This page covers the [regular](https://www.waveshare.com/esp32-s3-touch-lcd-4.3.htm) variant, not the [Type B](https://www.waveshare.com/esp32-s3-touch-lcd-4.3b.htm) variant.
 

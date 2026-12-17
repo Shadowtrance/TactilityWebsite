@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 handheld with LoRa, GPS, a keyboard, a 2.4" 320x240 display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

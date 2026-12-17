@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 board with a 2.8" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

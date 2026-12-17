@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+A compact ESP32-S3 device with a camera, a 2" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

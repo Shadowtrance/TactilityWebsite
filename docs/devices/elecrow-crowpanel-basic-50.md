@@ -2,10 +2,12 @@
 title: "Elecrow CrowPanel Basic 5.0\""
 vendor: Elecrow
 sdcard: true
-recommended: true
+recommended: false
 community: false
 incubating: false
 ---
+
+An ESP32-S3 board with a 5" 800x480 touch display, 4 MB of flash and 8 MB of PSRAM.
 
 ## Feature support
 
@@ -17,10 +19,6 @@ incubating: false
 | Touch | ✅ | `GT911` |
 | Backlight control | ✅ | Brightness control |
 | USB Mass Storage | ⚠️ | Configured, but not yet verified |
-
-## Known issues
-
-- Backlight: flickers somewhat. A fix is planned.
 
 ## Links
 

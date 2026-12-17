@@ -7,7 +7,7 @@ community: false
 incubating: false
 ---
 
-A 2.06" AMOLED touchscreen board with an `ESP32-S3`, an IMU, a real-time clock, a speaker and a microphone.
+An ESP32-S3 board with a 2.06" 410x502 AMOLED touch display, an IMU, a real-time clock, 32 MB of flash and 8 MB of PSRAM.
 
 ## Feature support
 

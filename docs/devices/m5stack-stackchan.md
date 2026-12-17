@@ -7,6 +7,8 @@ community: true
 incubating: false
 ---
 
+A desktop robot based on the M5Stack CoreS3, with an ESP32-S3, a camera, a 2" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 ## Feature support
 
 | Feature | Status | Notes |

@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+A compact ESP32 device with a 2" 320x240 touch display, 16 MB of flash and 8 MB of PSRAM.
+
 > [!WARNING]
 > Only the [original](https://docs.m5stack.com/en/core/Core2) version is supported, not [v1.1](https://docs.m5stack.com/en/core/Core2%20v1.1).
 

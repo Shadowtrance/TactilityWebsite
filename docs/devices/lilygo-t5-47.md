@@ -8,6 +8,8 @@ incubating: true
 installer: lilygo-t5-epd47-s3
 ---
 
+An ESP32-S3 board with a 4.7" 960x540 e-paper touch display, 16 MB of flash and 8 MB of PSRAM.
+
 > [!WARNING]
 > Only the V2 variant of the hardware is supported.
 

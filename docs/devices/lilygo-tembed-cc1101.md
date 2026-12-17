@@ -7,6 +7,8 @@ community: false
 incubating: false
 ---
 
+An ESP32-S3 handheld with a sub-GHz radio, an encoder wheel, a 1.9" 320x170 display, 16 MB of flash and 8 MB of PSRAM.
+
 > [!NOTE]
 > There's no separate firmware for this device yet. Flash the [CC1101 Plus](devices/lilygo-tembed-cc1101-plus.md) firmware instead.
 
