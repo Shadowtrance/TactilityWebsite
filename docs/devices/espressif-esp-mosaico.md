@@ -1,7 +1,7 @@
 ---
 title: "Espressif ESP-Mosaico"
 vendor: Espressif
-sdcard: true
+sdcard: false
 recommended: false
 community: false
 incubating: false
