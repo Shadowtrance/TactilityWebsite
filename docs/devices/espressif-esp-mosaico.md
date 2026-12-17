@@ -29,7 +29,7 @@ NAND that serves as the user-data volume.
 | Charger | ✅ | `TP4057` (hardware only) |
 | Audio | ✅ | `ES8311` codec with speaker amplifier and microphone |
 | Haptics | ✅ | PWM vibration motor, with an optional boot pulse |
-| Storage | ✅ | 128 MB SPI NAND (FAT + Dhara FTL) mounted at `/sdcard` |
+| Storage | ✅ | 128 MB SPI NAND (FAT + Dhara FTL) mounted at `/internal` |
 | USB Mass Storage | ✅ | Exposes the NAND user-data volume to a host |
 | USB serial console | ✅ | CDC-ACM console on the Type-C port |
 | USB host | ❌ | The single Type-C port is shared with device mode |
@@ -45,7 +45,7 @@ NAND that serves as the user-data volume.
 - The AI button has no application action; it is only the deep-sleep wake source.
 - The vibration motor plays a short pulse on boot. Its strength and duration come from
   Settings → Vibration, where it can also be disabled.
-- Mass storage mode suspends the local `/sdcard` mount while the host has control. Eject
+- Mass storage mode suspends the local `/internal` mount while the host has control. Eject
   the drive before leaving USB mode.
 - The NAND volume is FAT, which is not power-loss safe. Prefer Power → "Power off" over
   cutting power.
