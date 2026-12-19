@@ -1,7 +1,7 @@
 {
   "name": "Tactility",
   "tagline": "An operating system for ESP32 devices",
-  "description": "Tactility is an operating system for the ESP32 microcontroller family, with a launcher, apps, an App Hub and support for more than 50 devices.",
+  "description": "Tactility is an operating system for the ESP32 microcontroller family, with a launcher, apps, an App Hub and support for more than 40 devices.",
   "url": "https://tactilityproject.org",
   "repo": "https://github.com/TactilityProject",
   "installer": "https://install.tactilityproject.org/",

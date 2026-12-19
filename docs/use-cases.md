@@ -30,7 +30,7 @@ ESP32 devices are more capable than they look. Tactility gives games full contro
 
 For people who like to experiment with hardware, build their own devices or turn an idea into a project.
 
-- **Start from hardware you have**: Tactility runs on [many devices](supported-devices.md), from handhelds with keyboards to tablets and affordable "Cheap Yellow Display" boards.
+- **Start from hardware you have**: Tactility runs on [many devices](supported-devices.md), from handhelds with keyboards to tablets and large touch panels.
 - **Build your own device**: devices are described with device trees, so adding support for your own hardware mostly comes down to describing it and adding any missing drivers.
 - **Write apps without rebuilding firmware**: put apps on an SD card or install them from your PC over Wi-Fi. Use [LVGL](https://lvgl.io) for user interfaces, or draw pixels directly to the display.
 - **Experiment on your PC**: the simulator runs on Linux, macOS and Windows (with WSL), with profiles for different screen sizes.

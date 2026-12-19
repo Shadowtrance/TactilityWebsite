@@ -15,7 +15,7 @@
   "strings": {
     "en": {
       "tagline": "An operating system for ESP32 devices",
-      "description": "Tactility is an operating system for the ESP32 microcontroller family, with a launcher, apps, an App Hub and support for more than 50 devices.",
+      "description": "Tactility is an operating system for the ESP32 microcontroller family, with a launcher, apps, an App Hub and support for more than 40 devices.",
       "skip": "Skip to content",
       "menu": "Menu",
       "language": "Language",
@@ -64,7 +64,7 @@
     },
     "de": {
       "tagline": "Ein Betriebssystem für ESP32-Geräte",
-      "description": "Tactility ist ein Betriebssystem für die ESP32-Mikrocontroller-Familie, mit Launcher, Apps, einem App Hub und Unterstützung für mehr als 50 Geräte.",
+      "description": "Tactility ist ein Betriebssystem für die ESP32-Mikrocontroller-Familie, mit Launcher, Apps, einem App Hub und Unterstützung für mehr als 40 Geräte.",
       "skip": "Zum Inhalt springen",
       "menu": "Menü",
       "language": "Sprache",
@@ -113,7 +113,7 @@
     },
     "es": {
       "tagline": "Un sistema operativo para dispositivos ESP32",
-      "description": "Tactility es un sistema operativo para la familia de microcontroladores ESP32, con lanzador, apps, una App Hub y soporte para más de 50 dispositivos.",
+      "description": "Tactility es un sistema operativo para la familia de microcontroladores ESP32, con lanzador, apps, una App Hub y soporte para más de 40 dispositivos.",
       "skip": "Saltar al contenido",
       "menu": "Menú",
       "language": "Idioma",
@@ -162,7 +162,7 @@
     },
     "ja": {
       "tagline": "ESP32デバイスのためのオペレーティングシステム",
-      "description": "Tactilityは、ESP32マイコンファミリー向けのオペレーティングシステムです。ランチャー、アプリ、App Hubを備え、50種類以上のデバイスに対応しています。",
+      "description": "Tactilityは、ESP32マイコンファミリー向けのオペレーティングシステムです。ランチャー、アプリ、App Hubを備え、40種類以上のデバイスに対応しています。",
       "skip": "本文へスキップ",
       "menu": "メニュー",
       "language": "言語",
@@ -211,7 +211,7 @@
     },
     "zh": {
       "tagline": "面向 ESP32 设备的操作系统",
-      "description": "Tactility 是面向 ESP32 微控制器系列的操作系统，提供启动器、应用和 App Hub，支持 50 多款设备。",
+      "description": "Tactility 是面向 ESP32 微控制器系列的操作系统，提供启动器、应用和 App Hub，支持 40 多款设备。",
       "skip": "跳到正文",
       "menu": "菜单",
       "language": "语言",
@@ -260,7 +260,7 @@
     },
     "zh-tw": {
       "tagline": "專為 ESP32 裝置打造的作業系統",
-      "description": "Tactility 是專為 ESP32 微控制器系列打造的作業系統，提供啟動器、App 和 App Hub，支援 50 多款裝置。",
+      "description": "Tactility 是專為 ESP32 微控制器系列打造的作業系統，提供啟動器、App 和 App Hub，支援 40 多款裝置。",
       "skip": "跳到主要內容",
       "menu": "選單",
       "language": "語言",
@@ -309,7 +309,7 @@
     },
     "fr": {
       "tagline": "Un système d'exploitation pour les appareils ESP32",
-      "description": "Tactility est un système d'exploitation pour la famille de microcontrôleurs ESP32, avec un lanceur, des apps, un App Hub et la prise en charge de plus de 50 appareils.",
+      "description": "Tactility est un système d'exploitation pour la famille de microcontrôleurs ESP32, avec un lanceur, des apps, un App Hub et la prise en charge de plus de 40 appareils.",
       "skip": "Aller au contenu",
       "menu": "Menu",
       "language": "Langue",
@@ -358,7 +358,7 @@
     },
     "ko": {
       "tagline": "ESP32 기기를 위한 운영체제",
-      "description": "Tactility는 ESP32 마이크로컨트롤러 제품군을 위한 운영체제로, 런처, 앱, App Hub를 제공하며 50개가 넘는 기기를 지원합니다.",
+      "description": "Tactility는 ESP32 마이크로컨트롤러 제품군을 위한 운영체제로, 런처, 앱, App Hub를 제공하며 40개가 넘는 기기를 지원합니다.",
       "skip": "본문으로 건너뛰기",
       "menu": "메뉴",
       "language": "언어",
@@ -407,7 +407,7 @@
     },
     "pl": {
       "tagline": "System operacyjny dla urządzeń ESP32",
-      "description": "Tactility to system operacyjny dla mikrokontrolerów z rodziny ESP32, z launcherem, aplikacjami, App Hub i obsługą ponad 50 urządzeń.",
+      "description": "Tactility to system operacyjny dla mikrokontrolerów z rodziny ESP32, z launcherem, aplikacjami, App Hub i obsługą ponad 40 urządzeń.",
       "skip": "Przejdź do treści",
       "menu": "Menu",
       "language": "Język",
@@ -456,7 +456,7 @@
     },
     "pt": {
       "tagline": "Um sistema operativo para dispositivos ESP32",
-      "description": "O Tactility é um sistema operativo para a família de microcontroladores ESP32, com launcher, apps, App Hub e suporte para mais de 50 dispositivos.",
+      "description": "O Tactility é um sistema operativo para a família de microcontroladores ESP32, com launcher, apps, App Hub e suporte para mais de 40 dispositivos.",
       "skip": "Saltar para o conteúdo",
       "menu": "Menu",
       "language": "Idioma",

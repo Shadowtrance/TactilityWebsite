@@ -29,7 +29,7 @@ ESP32 裝置的效能比外表看起來強得多。Tactility 讓遊戲完全掌�
 
 獻給喜歡玩硬體、製作自己的裝置，或把想法變成專案的人。
 
-- **從手邊的硬體開始**：Tactility 可以在[眾多裝置](zh-tw/supported-devices.md)上執行，從附鍵盤的掌上型裝置到平板和價格實惠的「Cheap Yellow Display」（CYD）開發板。
+- **從手邊的硬體開始**：Tactility 可以在[眾多裝置](zh-tw/supported-devices.md)上執行，從附鍵盤的掌上型裝置到平板和大尺寸觸控螢幕。
 - **打造你自己的裝置**：裝置透過裝置樹（device tree）描述，所以為自己的硬體新增支援，主要就是描述硬體並補上缺少的驅動程式。
 - **不需要重新編譯韌體就能開發 App**：把 App 放到 SD 卡上，或從電腦透過 Wi-Fi 安裝。用 [LVGL](https://lvgl.io) 打造使用者介面，或直接在螢幕上繪製像素。
 - **在電腦上實驗**：模擬器可在 Linux、macOS 和 Windows（WSL）上執行，並提供不同螢幕尺寸的設定。

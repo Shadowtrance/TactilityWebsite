@@ -30,7 +30,7 @@ Los dispositivos ESP32 son más capaces de lo que parecen. Tactility da a los ju
 
 Para quienes disfrutan experimentando con hardware, construyendo sus propios dispositivos o convirtiendo una idea en un proyecto.
 
-- **Empieza con el hardware que tienes**: Tactility funciona en [muchos dispositivos](es/supported-devices.md), desde dispositivos de mano con teclado hasta tablets y las económicas placas «Cheap Yellow Display».
+- **Empieza con el hardware que tienes**: Tactility funciona en [muchos dispositivos](es/supported-devices.md), desde dispositivos de mano con teclado hasta tablets y grandes pantallas táctiles.
 - **Construye tu propio dispositivo**: los dispositivos se describen con device trees, así que dar soporte a tu propio hardware consiste sobre todo en describirlo y añadir los drivers que falten.
 - **Escribe apps sin recompilar el firmware**: pon apps en una tarjeta SD o instálalas desde tu PC por Wi-Fi. Usa [LVGL](https://lvgl.io) para interfaces de usuario o dibuja píxeles directamente en la pantalla.
 - **Experimenta en tu PC**: el simulador funciona en Linux, macOS y Windows (con WSL), con perfiles para distintos tamaños de pantalla.
