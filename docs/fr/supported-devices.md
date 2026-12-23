@@ -12,7 +12,7 @@ Certaines combinaisons matérielles sont officiellement prises en charge.
 
 ## Légende {#legend}
 
-- **⭐** : recommandé par le développeur.
+- **⭐** : recommandé par le développeur. En règle générale, ces appareils ont un lecteur de carte SD, un boîtier, au moins 8 Mo de PSRAM, assez de mémoire flash pour les mises à jour OTA et aucun problème matériel connu. Tous les appareils recommandés ne remplissent pas l'ensemble de ces critères.
 - **Carte SD** : le lecteur de carte SD fonctionne. « Pas de carte SD » signifie qu'il est absent, défectueux ou pas encore implémenté.
 - **Testé par la communauté** : le développeur ne possède pas ces cartes, le contrôle qualité repose donc sur la communauté.
 - **En incubation** : la prise en charge est encore en cours de développement.

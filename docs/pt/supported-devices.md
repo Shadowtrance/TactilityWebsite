@@ -12,7 +12,7 @@ Algumas combinações de hardware são suportadas oficialmente.
 
 ## Legenda {#legend}
 
-- **⭐**: recomendado pelo programador.
+- **⭐**: recomendado pelo programador. Como referência, estes dispositivos têm ranhura para cartão SD, caixa, pelo menos 8 MB de PSRAM, memória flash suficiente para atualizações OTA e nenhum problema de hardware conhecido. Nem todos os dispositivos recomendados cumprem todos estes critérios.
 - **Cartão SD**: a ranhura do cartão SD funciona. "Sem cartão SD" significa que não existe, está avariada ou ainda não foi implementada.
 - **Testado pela comunidade**: o programador não tem estas placas, por isso o controlo de qualidade depende da comunidade.
 - **Em incubação**: o suporte ainda está em desenvolvimento.

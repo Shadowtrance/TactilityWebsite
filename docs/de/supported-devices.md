@@ -12,7 +12,7 @@ Einige Hardware-Kombinationen werden offiziell unterstützt.
 
 ## Legende {#legend}
 
-- **⭐**: vom Entwickler empfohlen.
+- **⭐**: vom Entwickler empfohlen. Als Richtwert haben diese Geräte einen SD-Kartenslot, ein Gehäuse, mindestens 8 MB PSRAM, genug Flash-Speicher für OTA-Updates und keine bekannten Hardwareprobleme. Nicht jedes empfohlene Gerät erfüllt alle Kriterien.
 - **SD-Karte**: Der SD-Kartenslot funktioniert. „Keine SD-Karte“ heißt, dass er fehlt, defekt oder nicht implementiert ist.
 - **Von der Community getestet**: Diese Boards besitzt der Entwickler nicht, daher beschränkt sich die Qualitätskontrolle auf die Community.
 - **In Entwicklung**: An der Unterstützung wird noch gearbeitet.
