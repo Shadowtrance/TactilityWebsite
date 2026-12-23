@@ -1,6 +1,6 @@
 ---
 title: "インストール"
-description: "WebインストーラーでESP32デバイスにTactilityをインストールするか、リリースを手動で書き込みます。"
+description: "WebインストーラーでESP32デバイスにTactilityをインストールするか、リリースを手動で書き込むか、LinuxまたはmacOSのコンピューターで実行します。"
 options:
   - title: Webインストーラー
     text: ブラウザーから直接Tactilityをインストールできます。ツールは不要です。
@@ -11,6 +11,10 @@ options:
     text: デバイス用のファームウェアをダウンロードし、以下の手順で自分で書き込みます。
     label: リリースをダウンロード
     url: https://github.com/ByteWelder/Tactility/releases
+  - title: デスクトップ
+    text: Raspberry Piなどの64ビットLinuxコンピューターでTactilityを実行できます。LinuxまたはmacOSのシミュレーターで試すこともできます。
+    label: デスクトップ版をダウンロード
+    url: https://docs.tactilityproject.org/main/user-guide/linux-desktop/
 ---
 
 ## 手動での書き込み {#manual-flashing}
@@ -47,6 +51,15 @@ flash.ps COM3
 :::
 
 ::::
+
+## デスクトップとシミュレーター {#desktop-and-simulator}
+
+TactilityはESP32デバイスがなくても、コンピューター上で動作します：
+
+- [Linux Desktop](https://docs.tactilityproject.org/main/user-guide/linux-desktop/)：Raspberry Pi（64ビットOS）などの64ビットLinuxコンピューターでTactilityを実行します。ウィンドウ表示、全画面表示、または画面上の唯一のプログラムとして動作し、コンピューターのWi-Fi、Bluetooth、バッテリー、GPIOを使用します。
+- [シミュレーター](https://docs.tactilityproject.org/main/os-development/simulator/)：模擬ハードウェアを使って、LinuxまたはmacOSでTactilityとそのアプリを試せます。
+
+ダウンロードは各ページ（英語）にあります。
 
 ## 開発版ビルド {#development-builds}
 

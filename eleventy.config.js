@@ -111,7 +111,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("docs/CNAME");
   eleventyConfig.addPassthroughCopy({
     [`${fonts}/inter/files/inter-latin-wght-normal.woff2`]: "assets/fonts/inter.woff2",
+    [`${fonts}/inter/files/inter-latin-ext-wght-normal.woff2`]: "assets/fonts/inter-ext.woff2",
     [`${fonts}/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2`]: "assets/fonts/jetbrains-mono.woff2",
+    [`${fonts}/jetbrains-mono/files/jetbrains-mono-latin-ext-wght-normal.woff2`]: "assets/fonts/jetbrains-mono-ext.woff2",
   });
 
   // Device pages grouped for the directory: one group per vendor with several

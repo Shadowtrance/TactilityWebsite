@@ -1,6 +1,6 @@
 ---
 title: "安裝"
-description: "使用網頁安裝程式把 Tactility 安裝到你的 ESP32 裝置上，或手動燒錄發行版本。"
+description: "使用網頁安裝程式把 Tactility 安裝到你的 ESP32 裝置上，手動燒錄發行版本，或在 Linux 或 macOS 電腦上執行。"
 options:
   - title: 網頁安裝程式
     text: 直接在瀏覽器中安裝 Tactility，不需要任何工具。
@@ -11,6 +11,10 @@ options:
     text: 下載適用於你的裝置的韌體，依照下方說明自行燒錄。
     label: 下載發行版本
     url: https://github.com/ByteWelder/Tactility/releases
+  - title: 桌面版
+    text: 在 Raspberry Pi 或其他 64 位元 Linux 電腦上執行 Tactility，或在 Linux 或 macOS 上用模擬器體驗。
+    label: 下載桌面版
+    url: https://docs.tactilityproject.org/main/user-guide/linux-desktop/
 ---
 
 ## 手動燒錄 {#manual-flashing}
@@ -47,6 +51,15 @@ flash.ps COM3
 :::
 
 ::::
+
+## 桌面版與模擬器 {#desktop-and-simulator}
+
+沒有 ESP32 裝置，也可以在電腦上執行 Tactility：
+
+- [Linux Desktop](https://docs.tactilityproject.org/main/user-guide/linux-desktop/)：在 Raspberry Pi（64 位元作業系統）或其他 64 位元 Linux 電腦上執行 Tactility，可以在視窗中執行、全螢幕執行，或作為螢幕上唯一的程式執行。它使用電腦的 Wi-Fi、藍牙、電池和 GPIO。
+- [模擬器](https://docs.tactilityproject.org/main/os-development/simulator/)：在 Linux 或 macOS 上透過模擬硬體體驗 Tactility 及其 App。
+
+下載連結在上述頁面中（英文）。
 
 ## 開發版建置 {#development-builds}
 

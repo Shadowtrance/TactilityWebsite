@@ -1,6 +1,6 @@
 ---
 title: "安装"
-description: "使用网页安装器把 Tactility 安装到你的 ESP32 设备上，或手动烧录发布版本。"
+description: "使用网页安装器把 Tactility 安装到你的 ESP32 设备上，手动烧录发布版本，或在 Linux 或 macOS 电脑上运行。"
 options:
   - title: 网页安装器
     text: 直接在浏览器中安装 Tactility，无需任何工具。
@@ -11,6 +11,10 @@ options:
     text: 下载适用于你的设备的固件，按照下面的说明自行烧录。
     label: 下载发布版本
     url: https://github.com/ByteWelder/Tactility/releases
+  - title: 桌面版
+    text: 在树莓派或其他 64 位 Linux 电脑上运行 Tactility，或在 Linux 或 macOS 上用模拟器体验。
+    label: 下载桌面版
+    url: https://docs.tactilityproject.org/main/user-guide/linux-desktop/
 ---
 
 ## 手动烧录 {#manual-flashing}
@@ -47,6 +51,15 @@ flash.ps COM3
 :::
 
 ::::
+
+## 桌面版和模拟器 {#desktop-and-simulator}
+
+没有 ESP32 设备，也可以在电脑上运行 Tactility：
+
+- [Linux Desktop](https://docs.tactilityproject.org/main/user-guide/linux-desktop/)：在树莓派（64 位系统）或其他 64 位 Linux 电脑上运行 Tactility，可以在窗口中运行、全屏运行，或作为屏幕上唯一的程序运行。它使用电脑的 Wi-Fi、蓝牙、电池和 GPIO。
+- [模拟器](https://docs.tactilityproject.org/main/os-development/simulator/)：在 Linux 或 macOS 上通过模拟硬件体验 Tactility 及其应用。
+
+下载链接在上述页面中（英文）。
 
 ## 开发版构建 {#development-builds}
 
